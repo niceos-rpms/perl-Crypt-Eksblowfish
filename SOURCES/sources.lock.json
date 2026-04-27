@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Crypt-Eksblowfish-0.009.tar.gz",
+      "gost12": "c19f48c38c51da49945718e78a774dd290704a3c15f254876022d3b8ce714144",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Crypt-Eksblowfish-0.009.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Crypt-Eksblowfish-0.009.tar.gz",
+      "sha256": "3cc7126d5841107237a9be2dc5c7fbc167cf3c4b4ce34678a8448b850757014c",
+      "size": 36302,
+      "token": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Crypt-Eksblowfish-0.009.tar.gz",
+      "wanted": "Crypt-Eksblowfish-0.009.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Crypt-Eksblowfish",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.009-1",
+    "name": "perl-Crypt-Eksblowfish",
+    "release": "1",
+    "version": "0.009"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Crypt-Eksblowfish.spec",
+    "gost12": "c653469965685deadcf79d4b19b6829020f88c4a5449fcde5c6e8f8e502b7bd7",
+    "preprocessed_sha256": "1cb968c1a84fe343d6b52304b46ace04bfa4d6cac6f44667bf03cb10e02db7eb",
+    "sha256": "6736068ab36ec3a94774d972af9cbb1a4d089b46a216b60cba6a93b3e1bc378c"
+  }
+}

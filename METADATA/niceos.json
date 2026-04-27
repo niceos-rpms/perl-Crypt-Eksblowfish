@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-crypt-eksblowfish:perl-crypt-eksblowfish:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl(Class::Mix) >= 0.001",
+      "perl(ExtUtils::CBuilder) >= 0.15",
+      "perl(MIME::Base64) >= 2.21",
+      "perl(Module::Build)",
+      "perl(Test::More)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Class::Mix) >= 0.001",
+      "perl(MIME::Base64) >= 2.21",
+      "perl(XSLoader)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Crypt-Eksblowfish@0.009-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fcc07ea6d06fb5499150e8a14f049550d026db084520fc091ff54684fd7556ed",
+  "metadata_format": 2,
+  "package_dir": "perl-Crypt-Eksblowfish",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Crypt-Eksblowfish.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Crypt-Eksblowfish-0.009.tar.gz",
+        "gost12": "c19f48c38c51da49945718e78a774dd290704a3c15f254876022d3b8ce714144",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Crypt-Eksblowfish-0.009.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Crypt-Eksblowfish-0.009.tar.gz",
+        "sha256": "3cc7126d5841107237a9be2dc5c7fbc167cf3c4b4ce34678a8448b850757014c",
+        "size": 36302,
+        "token": "https://cpan.metacpan.org/authors/id/Z/ZE/ZEFRAM/Crypt-Eksblowfish-0.009.tar.gz",
+        "wanted": "Crypt-Eksblowfish-0.009.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.009-1",
+    "gost12": "c653469965685deadcf79d4b19b6829020f88c4a5449fcde5c6e8f8e502b7bd7",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Crypt-Eksblowfish",
+    "preprocessed_sha256": "1cb968c1a84fe343d6b52304b46ace04bfa4d6cac6f44667bf03cb10e02db7eb",
+    "release": "1",
+    "sha256": "6736068ab36ec3a94774d972af9cbb1a4d089b46a216b60cba6a93b3e1bc378c",
+    "summary": "Eksblowfish block cipher",
+    "url": "https://metacpan.org/release/Crypt-Eksblowfish",
+    "version": "0.009"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
